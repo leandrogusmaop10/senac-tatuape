@@ -1,4 +1,11 @@
+![GitHub License](https://img.shields.io/github/license/leandrogusmaop10/senac-tatuape?style=flat)
+
+
+
 # Repositório de Estudos - Técnico em Informática (SENAC Tatuapé)
+
+## autor
+Leandro Gusmão
 
 Este repositório reúne todo o conteúdo de estudo, projetos e atividades desenvolvidas ao longo do curso **Técnico em Informática do SENAC Tatuapé**.  
 O objetivo é organizar, documentar e compartilhar o aprendizado em cada **Unidade Curricular (UC)**, de forma clara e acessível.
